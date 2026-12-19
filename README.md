@@ -21,8 +21,8 @@
 + 📫 How to reach me: harshadpawar8555@gmail.com
 + 💬 Trying to make coding accessible (on mobile) to all the coding enthusiast.
 + 💻 Have interest in Product building (from feature addition to research to UI/UX to developement to funnel optimsation)
-+ 📝 [Resume](https://drive.google.com/file/d/1YLhIScmF_J0dJDNJiVac7cQH0M07fcoh/view?usp=sharing)
-+ 📝 [Portfolio](https://spartanharshad.github.io/)
+<!-- + 📝 [Resume](https://drive.google.com/file/d/1YLhIScmF_J0dJDNJiVac7cQH0M07fcoh/view?usp=sharing) -->
++ 📝 [Portfolio](https://hpx5.github.io)
 + ⚡ Fun fact : Don't Talk about Crush | Only Know About App Crash 
 + ✍️ Sharing my knowledge through Blogs <a>https://hashnode.com/@Harshad555</a> and Opensource Projects.
 
